@@ -9,19 +9,25 @@ This is distilled from [(mini)conda](https://conda.io) installation for:
 
 Just uncompress and activate like any virtualenv.
 Mac, Linux (Unix-es):
+
 `$ . ./path/to/uncompressed/virtualenv/bin/activate`
+
 Win:
+
 `> call .\path\to\uncompressed\virtualenv\Scripts\activate.bat`
 
 Once you have activated it, you can start doing magic.
 
 E.g. you can run python:
+
 `python`
 
 Or install any package for Python from pypi.org:
+
 `python -m pip install django`
 
 **OR - and this starts to become interesting - install ANYTHING from conda repos. E.g. even go lang, nodejs, or nice GUI app like Firefox (yes, full-featured GUI application!):**
+
 `python -m conda install -c conda-forge go`
 `python -m conda install -c conda-forge nodejs`
 `python -m conda install -c conda-forge firefox`
