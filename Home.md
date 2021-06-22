@@ -29,5 +29,7 @@ Or install any package for Python from pypi.org:
 **OR - and this starts to become interesting - install ANYTHING from conda repos. E.g. even go lang, nodejs, or nice GUI app like Firefox (yes, full-featured GUI application!):**
 
 `python -m conda install -c conda-forge go`
+
 `python -m conda install -c conda-forge nodejs`
+
 `python -m conda install -c conda-forge firefox`
