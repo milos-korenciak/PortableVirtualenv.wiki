@@ -8,13 +8,30 @@ This is distilled from [(mini)conda](https://conda.io) installation for:
 * (Mac arm64 is pending)
 
 Just uncompress and activate like any virtualenv.
-Mac, Linux (Unix-es):
+**Mac, Linux (Unix-es):**
 
 `$ . ./path/to/uncompressed/virtualenv/bin/activate`
 
-Win:
+OR better in 3.10 version (for general tools / program access on PATH):
+
+`$ . ./path/to/uncompressed/virtualenv/bin/activate-nonisolated`
+
+OR in 3.10 version (only tools in virtual env):
+
+`$ . ./path/to/uncompressed/virtualenv/bin/activate-nonisolated`
+
+**Win:**
 
 `> call .\path\to\uncompressed\virtualenv\Scripts\activate.bat`
+
+OR better in 3.10 version (for general tools / program access on PATH):
+
+`> call .\path\to\uncompressed\virtualenv\Scripts\activate-nonisolated.bat`
+
+OR in 3.10 version (only tools in virtual env):
+
+`> call .\path\to\uncompressed\virtualenv\Scripts\activate-isolated.bat`
+
 
 Once you have activated it, you can start doing magic.
 
